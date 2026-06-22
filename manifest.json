@@ -1,0 +1,22 @@
+{
+  "name": "Tofali Hub",
+  "short_name": "Tofali Hub",
+  "description": "Tofali bora, cement imara na huduma ya haraka kwa ajili ya ujenzi wa kudumu.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b7192a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

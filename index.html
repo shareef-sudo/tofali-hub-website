@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Tofali Hub | Tofali Bora na Cement kwa Ujenzi Imara</title>
+  <meta 
+  name="description" 
+  content="Tofali Hub tunazalisha tofali bora na kusambaza cement kwa ajili ya ujenzi imara, salama na wa kisasa. Pata tofali, cement na delivery kwa bei nafuu Tanzania."
+>
+
+<meta 
+  name="keywords" 
+  content="Tofali Hub, tofali Tanzania, cement Tanzania, tofali bora, vifaa vya ujenzi, tofali za ujenzi, cement, delivery ya tofali, ujenzi imara"
+>
+
+<meta name="author" content="Tofali Hub">
+<meta name="robots" content="index, follow">
+
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+
+<meta property="og:title" content="Tofali Hub | Tofali Bora na Cement kwa Ujenzi Imara">
+<meta 
+  property="og:description" 
+  content="Jenga imara na Tofali Hub. Tunazalisha tofali bora na kusambaza cement kwa ajili ya ujenzi salama, wa kisasa na wa kudumu."
+>
+<meta property="og:image" content="images/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sw_TZ">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tofali Hub | Tofali Bora na Cement kwa Ujenzi Imara">
+<meta 
+  name="twitter:description" 
+  content="Tofali bora, cement imara na delivery ya haraka kwa ajili ya ujenzi wako."
+>
+<meta name="twitter:image" content="images/logo.png">
+<meta name="theme-color" content="#b7192a">
+<link rel="manifest" href="manifest.json">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" 
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandRed: "#b7192a",
+            brandDark: "#1f1f1f",
+            brandGray: "#f7f7f7"
+          },
+          fontFamily: {
+            mont: ["Montserrat", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="font-mont bg-white text-gray-800 overflow-x-hidden">
+
+  <!-- HEADER -->
+  <header id="header" class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-lg transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-24 flex items-center justify-between">
+      
+      <a href="#home" class="flex items-center">
+        <img src="images/logo.png" alt="Tofali Hub Logo" class="h-20 w-auto object-contain">
+      </a>
+
+      <ul id="navLinks" class="hidden lg:flex items-center gap-8 font-semibold text-sm">
+        <li><a class="nav-link" href="#home">Mwanzo</a></li>
+        <li><a class="nav-link" href="#about">Kuhusu</a></li>
+        <li><a class="nav-link" href="#services">Huduma</a></li>
+        <li><a class="nav-link" href="#products">Bidhaa</a></li>
+        <li><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li><a class="nav-link" href="#contact">Mawasiliano</a></li>
+      </ul>
+
+      <a href="#contact" class="hidden lg:inline-flex items-center gap-2 bg-brandRed text-white px-6 py-3 rounded-xl font-bold hover:bg-red-800 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+        <i class="fa-brands fa-whatsapp"></i>
+        Agiza Sasa
+      </a>
+
+      <button id="menuBtn" class="lg:hidden text-brandRed text-3xl">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu" class="lg:hidden hidden bg-white border-t shadow-xl">
+      <div class="px-6 py-6 flex flex-col gap-5 font-semibold">
+        <a href="#home" class="mobile-link">Mwanzo</a>
+        <a href="#about" class="mobile-link">Kuhusu</a>
+        <a href="#services" class="mobile-link">Huduma</a>
+        <a href="#products" class="mobile-link">Bidhaa</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#contact" class="mobile-link">Mawasiliano</a>
+        <a href="#contact" class="bg-brandRed text-white text-center px-5 py-3 rounded-xl font-bold">
+          Agiza Sasa
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center"></div>
+    <div class="absolute inset-0 bg-black/70"></div>
+    <div class="absolute top-32 right-10 w-72 h-72 bg-brandRed/30 rounded-full blur-3xl animate-pulse"></div>
+    <div class="absolute bottom-20 left-10 w-52 h-52 bg-white/10 rounded-full blur-3xl"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="reveal">
+        <span class="inline-flex items-center gap-2 bg-brandRed text-white px-5 py-2 rounded-full text-sm font-bold mb-6 shadow-lg">
+          <i class="fa-solid fa-hard-hat"></i>
+          Tofali Bora • Cement Imara • Delivery ya Haraka
+        </span>
+
+        <h1 class="text-white text-5xl md:text-7xl font-black leading-tight mb-6 tracking-tight">
+          Jenga Imara na <span class="text-red-400">Tofali Bora</span> kutoka Tofali Hub
+        </h1>
+
+        <p class="text-gray-200 text-lg md:text-xl mb-8 max-w-2xl">
+          Tunazalisha tofali za ubora wa juu na kusambaza cement kwa ajili ya ujenzi salama, wa kisasa na wa kudumu.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="btn-main">
+            <i class="fa-brands fa-whatsapp"></i>
+            Agiza Sasa
+          </a>
+
+          <a href="#services" class="btn-light">
+            <i class="fa-solid fa-arrow-down"></i>
+            Angalia Huduma
+          </a>
+        </div>
+      </div>
+
+      <div class="hidden lg:block reveal">
+        <div class="relative">
+          <div class="absolute -inset-5 bg-brandRed/30 rounded-3xl blur-2xl"></div>
+          <div class="relative bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-8 text-white shadow-2xl floating-card">
+            <div class="grid grid-cols-2 gap-5">
+              <div class="hero-stat">
+                <i class="fa-solid fa-cubes text-4xl text-red-300 mb-4"></i>
+                <h3 class="text-3xl font-black counter" data-target="100">0</h3>
+                <p>Ubora wa Bidhaa</p>
+              </div>
+
+              <div class="hero-stat">
+                <i class="fa-solid fa-truck-fast text-4xl text-red-300 mb-4"></i>
+                <h3 class="text-3xl font-black counter" data-target="24">0</h3>
+                <p>Huduma ya Haraka</p>
+              </div>
+
+              <div class="hero-stat">
+                <i class="fa-solid fa-handshake text-4xl text-red-300 mb-4"></i>
+                <h3 class="text-3xl font-black counter" data-target="500">0</h3>
+                <p>Wateja Tunaowahudumia</p>
+              </div>
+
+              <div class="hero-stat">
+                <i class="fa-solid fa-shield-halved text-4xl text-red-300 mb-4"></i>
+                <h3 class="text-3xl font-black counter" data-target="100">0</h3>
+                <p>Uaminifu</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+      
+      <div class="reveal">
+        <span class="section-badge">
+          <i class="fa-solid fa-circle-info"></i>
+          Kuhusu Tofali Hub
+        </span>
+
+        <h2 class="section-title">
+          Msingi imara wa ndoto yako ya ujenzi
+        </h2>
+
+        <p class="text-gray-600 mb-5 leading-relaxed">
+          Tofali Hub ni mshirika wako wa kuaminika katika ujenzi imara, salama na wa kisasa. Tunajihusisha na utengenezaji wa tofali zenye viwango pamoja na usambazaji wa cement kwa wateja binafsi, mafundi, wakandarasi na kampuni za ujenzi.
+        </p>
+
+        <p class="text-gray-600 mb-8 leading-relaxed">
+          Tunathamini ubora, huduma ya haraka na bei nafuu ili kuhakikisha kila mteja anapata vifaa bora vya ujenzi kwa wakati.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="mini-feature">
+            <i class="fa-solid fa-check"></i>
+            Bidhaa zenye viwango
+          </div>
+          <div class="mini-feature">
+            <i class="fa-solid fa-check"></i>
+            Bei nafuu
+          </div>
+          <div class="mini-feature">
+            <i class="fa-solid fa-check"></i>
+            Huduma ya haraka
+          </div>
+          <div class="mini-feature">
+            <i class="fa-solid fa-check"></i>
+            Uaminifu kwa mteja
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="bg-gradient-to-br from-brandRed to-red-950 text-white rounded-3xl p-8 md:p-10 shadow-2xl relative overflow-hidden">
+          <div class="absolute -top-10 -right-10 w-40 h-40 bg-white/10 rounded-full"></div>
+
+          <h3 class="text-3xl font-black mb-8 relative z-10">
+            Kwa nini uchague Tofali Hub?
+          </h3>
+
+          <div class="space-y-6 relative z-10">
+            <div class="why-card">
+              <i class="fa-solid fa-award"></i>
+              <div>
+                <h4>Ubora wa Juu</h4>
+                <p>Tofali imara na cement bora kwa ujenzi wa kudumu.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <i class="fa-solid fa-coins"></i>
+              <div>
+                <h4>Bei Nafuu</h4>
+                <p>Bei rafiki kwa wateja bila kupunguza ubora wa bidhaa.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <h4>Huduma ya Haraka</h4>
+                <p>Tunazingatia muda na mahitaji ya kila mteja.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-24 bg-brandGray">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <span class="section-badge">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          Huduma Zetu
+        </span>
+
+        <h2 class="section-title">
+          Tunakusaidia kujenga kwa uhakika
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fa-solid fa-cubes"></i>
+          </div>
+          <h3>Utengenezaji wa Tofali</h3>
+          <p>Tofali bora kwa nyumba, kuta, majengo ya biashara na miradi mbalimbali.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fa-solid fa-industry"></i>
+          </div>
+          <h3>Usambazaji wa Cement</h3>
+          <p>Cement bora kwa ajili ya ujenzi imara, salama na wa kisasa.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <h3>Delivery ya Vifaa</h3>
+          <p>Tunasaidia kufikisha tofali na cement eneo la mradi wako kwa wakati.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <span class="section-badge">
+          <i class="fa-solid fa-boxes-stacked"></i>
+          Bidhaa Zetu
+        </span>
+
+        <h2 class="section-title">
+          Bidhaa bora kwa ujenzi wa kudumu
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="product-card reveal">
+          <div class="product-img bg-[url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80')]"></div>
+          <div class="p-7">
+            <h3>Tofali za Ujenzi</h3>
+            <p>Tofali imara kwa matumizi ya nyumba, kuta na majengo mbalimbali.</p>
+            <a href="#contact">Uliza Bei <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="product-img bg-[url('https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=900&q=80')]"></div>
+          <div class="p-7">
+            <h3>Cement</h3>
+            <p>Cement bora inayofaa kwa matumizi mbalimbali ya ujenzi.</p>
+            <a href="#contact">Uliza Bei <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="product-img bg-[url('https://images.unsplash.com/photo-1581091870622-2c41c5c9a44a?auto=format&fit=crop&w=900&q=80')]"></div>
+          <div class="p-7">
+            <h3>Delivery ya Bidhaa</h3>
+            <p>Tunafikisha bidhaa zako kwa wakati kulingana na eneo la mradi.</p>
+            <a href="#contact">Wasiliana Nasi <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-24 bg-brandGray">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <span class="section-badge">
+          <i class="fa-solid fa-images"></i>
+          Gallery
+        </span>
+
+        <h2 class="section-title">
+          Muonekano wa bidhaa na ujenzi bora
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-5">
+        <div class="gallery-img bg-[url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80')] reveal"></div>
+        <div class="gallery-img bg-[url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80')] reveal"></div>
+        <div class="gallery-img bg-[url('https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=900&q=80')] reveal"></div>
+        <div class="gallery-img bg-[url('https://images.unsplash.com/photo-1581091870622-2c41c5c9a44a?auto=format&fit=crop&w=900&q=80')] reveal"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-24 bg-gradient-to-br from-brandRed to-red-950 text-white text-center relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-60 h-60 bg-white/10 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 right-0 w-72 h-72 bg-black/20 rounded-full blur-3xl"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-5 reveal">
+      <h2 class="text-4xl md:text-5xl font-black mb-5">
+        Unahitaji tofali au cement kwa mradi wako?
+      </h2>
+      <p class="text-lg text-gray-100 mb-8">
+        Wasiliana nasi leo upate bei nzuri, huduma ya haraka na bidhaa zenye ubora.
+      </p>
+
+      <a href="#contact" class="inline-flex items-center gap-3 bg-white text-brandRed px-8 py-4 rounded-xl font-black hover:-translate-y-1 transition-all duration-300 shadow-xl">
+        <i class="fa-brands fa-whatsapp"></i>
+        Agiza Leo
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+      
+      <div class="reveal">
+        <span class="section-badge">
+          <i class="fa-solid fa-phone-volume"></i>
+          Mawasiliano
+        </span>
+
+        <h2 class="section-title">
+          Tupo tayari kukuhudumia
+        </h2>
+
+        <p class="text-gray-600 mb-8 leading-relaxed">
+          Jaza fomu hii kwa ajili ya kuagiza tofali, cement au kupata ushauri kuhusu vifaa vya ujenzi.
+        </p>
+
+        <div class="space-y-4">
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+255 716 992 077</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@tofalihub.co.tz</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Tanzania</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal">
+        <div class="grid md:grid-cols-2 gap-4">
+          <input type="text" placeholder="Jina lako" required>
+          <input type="tel" placeholder="Namba ya simu" required>
+        </div>
+
+        <input type="text" placeholder="Eneo la ujenzi">
+
+        <select required>
+          <option value="">Unahitaji nini?</option>
+          <option>Tofali</option>
+          <option>Cement</option>
+          <option>Tofali na Cement</option>
+          <option>Ushauri wa vifaa</option>
+        </select>
+
+        <textarea rows="5" placeholder="Andika ujumbe wako"></textarea>
+
+        <button type="submit">
+          <i class="fa-brands fa-whatsapp"></i>
+          Tuma WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-brandDark text-white pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10 items-center text-center md:text-left">
+        
+        <div>
+          <img src="images/logo.png" alt="Tofali Hub Logo" class="h-20 mx-auto md:mx-0 mb-4">
+          <p class="text-gray-300 text-sm">
+            Tofali Bora, Cement Imara, Ujenzi wa Kudumu.
+          </p>
+        </div>
+
+        <div class="text-center">
+          <h4 class="font-black mb-4">Tufuate Mitandaoni</h4>
+          <div class="flex justify-center gap-4">
+            <a href="https://www.instagram.com/Tofali_Hub" target="_blank" class="social-icon instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/@Tofali_Hub" target="_blank" class="social-icon tiktok">
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+            <a href="https://wa.me/255716992077" target="_blank" class="social-icon whatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+
+          <p class="text-gray-400 text-sm mt-4">@Tofali_Hub</p>
+        </div>
+
+        <div class="md:text-right">
+          <h4 class="font-black mb-4">Mawasiliano</h4>
+          <p class="text-gray-300 text-sm">+255 716 992 077</p>
+          <p class="text-gray-300 text-sm">info@tofalihub.co.tz</p>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-10 pt-6 text-center text-gray-400 text-sm">
+        © 2026 Tofali Hub. Haki zote zimehifadhiwa. Version 2.5.0
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/255716992077" target="_blank" class="floating-whatsapp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" class="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
